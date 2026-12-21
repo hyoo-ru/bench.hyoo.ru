@@ -1,6 +1,6 @@
 {
   "name": "hyoo_bench_app",
-  "version": "0.0.1",
+  "version": "0.0.20261221163952",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$hyoo_bench_app",
     "$hyoo_bench",
@@ -242,9 +246,5 @@
     "$mol_icon_tick",
     "$mol_labeler",
     "$mol_compare_text"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }

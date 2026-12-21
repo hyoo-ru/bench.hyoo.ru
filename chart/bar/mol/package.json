@@ -1,6 +1,6 @@
 {
   "name": "hyoo_bench_chart_bar_mol",
-  "version": "0.0.1",
+  "version": "0.0.20261221164058",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$hyoo_bench_chart_bar_mol",
     "$hyoo_bench_chart_bar",
@@ -168,9 +172,5 @@
     "$mol_coord",
     "$mol_plot_group",
     "$mol_range2"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }

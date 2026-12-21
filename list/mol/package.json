@@ -1,6 +1,6 @@
 {
   "name": "hyoo_bench_list_mol",
-  "version": "0.0.1",
+  "version": "0.0.20261221164009",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$hyoo_bench_list_mol",
     "$hyoo_bench_list",
@@ -148,9 +152,5 @@
     "$mol_dom_event",
     "$mol_action",
     "$mol_dom_transfer"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }

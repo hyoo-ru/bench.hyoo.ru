@@ -1,6 +1,6 @@
 {
   "name": "hyoo_bench_list_moljsx",
-  "version": "0.0.1",
+  "version": "0.0.20261221164023",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$hyoo_bench_list_moljsx",
     "$hyoo_bench_list",
@@ -96,9 +100,5 @@
     "$mol_wire_plex",
     "$mol_dom_listener",
     "$mol_jsx_attach"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }
