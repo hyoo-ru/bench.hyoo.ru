@@ -1,6 +1,6 @@
 {
   "name": "hyoo_bench_app",
-  "version": "0.0.20261225143201",
+  "version": "0.0.20261226135819",
   "exports": {
     "node": {
       "import": "./node.mjs",
