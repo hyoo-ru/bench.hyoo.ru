@@ -1,6 +1,6 @@
 {
   "name": "hyoo_bench_chart_bar_mol",
-  "version": "0.0.20261226135924",
+  "version": "0.0.20261227141611",
   "exports": {
     "node": {
       "import": "./node.mjs",
