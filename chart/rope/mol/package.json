@@ -1,6 +1,6 @@
 {
   "name": "hyoo_bench_chart_rope_mol",
-  "version": "0.0.20261227141555",
+  "version": "0.0.20261228173131",
   "exports": {
     "node": {
       "import": "./node.mjs",
