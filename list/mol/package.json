@@ -1,6 +1,6 @@
 {
   "name": "hyoo_bench_list_mol",
-  "version": "0.0.20261228173059",
+  "version": "0.0.20261229153827",
   "exports": {
     "node": {
       "import": "./node.mjs",
